@@ -1,0 +1,7 @@
+{
+  "name": "Babaji AI Assistant",
+  "description": "A sleek and modern personal AI assistant named 'Babaji'. Experience intuitive chat with a friendly AI, designed for both desktop and mobile platforms with a welcoming and innovative interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
